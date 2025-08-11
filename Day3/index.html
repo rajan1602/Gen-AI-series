@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSA Instructor Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <div id="balloons-container"></div>
+
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h3>DSA Pro</h3>
+            </div>
+            <ul class="sidebar-menu">
+                <li id="new-chat-btn"><i class="fa-solid fa-plus"></i> New Chat</li>
+                <li><i class="fa-solid fa-history"></i> History</li>
+                <li><i class="fa-solid fa-star"></i> Favorites</li>
+            </ul>
+            <div class="sidebar-footer">
+                <div class="theme-switcher">
+                    <h4>Theme</h4>
+                    <div class="theme-buttons">
+                        <button id="light-mode-btn" title="Light Mode"><i class="fa-solid fa-sun"></i></button>
+                        <button id="dark-mode-btn" title="Dark Mode"><i class="fa-solid fa-moon"></i></button>
+                        <button id="system-mode-btn" title="System Default"><i class="fa-solid fa-desktop"></i></button>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Chat Container -->
+        <div class="chat-container">
+            <div class="chat-header">
+                <h2>DSA Instructor</h2>
+            </div>
+            <div class="chat-box" id="chat-box">
+                <div class="message bot-message">
+                    <p>Hello! I am your Data Structures and Algorithms Instructor. Ask me any problem related to DSA.</p>
+                </div>
+            </div>
+            <form class="chat-input" id="chat-form">
+                <input type="text" id="user-input" placeholder="Ask a question about DSA...">
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
